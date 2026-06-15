@@ -1,0 +1,6 @@
+{
+  "name": "zycroft PC",
+  "description": "A PC Part Picker application featuring component selection, total price calculation, wattage estimation, and real-time compatibility checks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
